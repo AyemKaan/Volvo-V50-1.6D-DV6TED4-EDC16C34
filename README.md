@@ -1,4 +1,4 @@
-# 2010 Volvo V50 1.6D (DV6TED4) — Bosch EDC16C34-2.30 (`SW 1037503149P403850_`) Stage 1+ Tuning Package
+# 2010 Volvo V50 1.6D (DV6TED4) — Bosch EDC16C34-2.30 (`SW 1037503149P403850_`) Stage 1+ Tuning Package (v2)
 
 [![ECU](https://img.shields.io/badge/ECU-Bosch_EDC16C34--2.30-0ea5e9?style=for-the-badge)](https://github.com/AyemKaan/Volvo-V50-1.6D-DV6TED4-EDC16C34)
 [![SW](https://img.shields.io/badge/SW-1037503149P403850__-38bdf8?style=for-the-badge)](https://github.com/AyemKaan/Volvo-V50-1.6D-DV6TED4-EDC16C34)
@@ -8,12 +8,12 @@
 [![Emissions](https://img.shields.io/badge/EGR_%2F_DPF_%2F_ADM-OFF-ef4444?style=for-the-badge)](#clean-base-emissions--dtc-restoration)
 [![Checksum](https://img.shields.io/badge/Checksum-12%2F12_0xCAFEAFFE_Verified-10b981?style=for-the-badge)](#included-binary--checksums)
 
-Standalone **Stage 1+ (~135–140 HP / ~300–310 Nm)** calibration package with **4500 RPM Synchro Popcorn Hardcut**, **2500 RPM Launch Control**, **EGR / DPF / ADM (Eolys) Delete**, **260 km/h Vmax**, and **107 restored critical safety DTCs** for the **2010 Volvo V50 1.6D (DV6TED4)** equipped with **Bosch EDC16C34-2.30**.
+Standalone **v2** **Stage 1+ (~135–140 HP / ~300–310 Nm)** calibration package with **4500 RPM Synchro Popcorn Hardcut**, **2500 RPM Launch Control**, **EGR / DPF / ADM (Eolys) Delete**, **260 km/h Vmax**, and **105 restored critical safety DTCs** for the **2010 Volvo V50 1.6D (DV6TED4)** equipped with **Bosch EDC16C34-2.30**.
 
 > [!IMPORTANT]
 > **Multimap Version & Custom Calibrations — Please Get In Touch:**
-> This repository contains **only** the standalone **Stage 1+** binary (`Volvo_V50_1.6D_Mod3_Stage1Plus_Popcorn4500_Launch2500.FLS`).
-> The **3-Mode Switchable Multimap** (steering-wheel switchable Eco / Stock / Stage 1+ with live tachometer & glow-plug mode indication) is **not uploaded here** — please contact me for inquiries:
+> This repository contains **only** the standalone **Stage 1+ Popcorn** binary (`Volvo_V50_1.6D_Mod2_Stage1Plus_Popcorn4500_Launch2500.FLS`).
+> The **3-Mode Switchable Multimap** (steering-wheel switchable **Stock / Stage 1+ Clean Popcorn / Stage 1+ Smoke Hard Cut** with live tachometer & glow-plug mode indication) is **not uploaded here** — please contact me for inquiries:
 > - **Email:** `kaanyildirim6000@gmail.com`
 > - **Website:** https://kaanyildirim.com/
 > - **GitHub:** https://github.com/AyemKaan
@@ -24,7 +24,7 @@ Standalone **Stage 1+ (~135–140 HP / ~300–310 Nm)** calibration package with
 
 | Parameter | Value |
 | :--- | :--- |
-| **Vehicle / Engine** | 2010 Volvo V50 1.6D (`DV6TED4` / `D4164T`, 1.6L 16V Common-Rail Diesel, 5-Speed Manual) |
+| **Vehicle / Engine** | 2010 Volvo V50 1.6D (`DV6TED4` / `D4164T`, 1.6L 16V Common-Rail Diesel, 5-Speed Manual, Non-Start-Stop) |
 | **Hardware Setup** | Stock `GT1544V` VNT Turbocharger, Stock Injectors / CP3 Pump, Empty Downpipe |
 | **Stock Output** | `109 PS` (`80 kW`) / `240 Nm` (`265 Nm` factory overboost peak) |
 | **Stage 1+ Target** | `~135–140 HP` / `~300–310 Nm` (`310.0 Nm` indicated peak @ `2250 RPM`, smoke-free `lambda >= 1.09`) |
@@ -41,7 +41,7 @@ All 12 Bosch EDC16C34 `FADECAFE / CAFEAFFE` Flash checksum blocks (`BOOT`, `CBOO
 
 | File | Description | Size | `0x0FFF7C` (Code CS) | `0x1FDF78` (Cal CS) | SHA-256 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **`Volvo_V50_1.6D_Mod3_Stage1Plus_Popcorn4500_Launch2500.FLS`** | Stage 1+ + Popcorn 4500 + Launch 2500 + EGR/DPF/ADM Off + Vmax 260 + 107 DTCs | `2,097,152 B` | `0xB8A83A05` | `0x81D967ED` | `cb19edf75787ad3fcfa7d368154ea3ff8a353476e78c3fa49bda65daf5bd4674` |
+| **`Volvo_V50_1.6D_Mod2_Stage1Plus_Popcorn4500_Launch2500.FLS`** | Stage 1+ + Popcorn 4500 + Launch 2500 + EGR/DPF/ADM Off + Vmax 260 + 105 DTCs | `2,097,152 B` | `0xB8A83A45` | `0x82D968ED` | `2ce96d6e2351f272835873b5dfab23efdea40a70fbc91988cf1353f4edf5471f` |
 
 ---
 
@@ -84,15 +84,15 @@ Both limiters operate cycle-synchronously on every cylinder TDC (`Synchro`) dire
 - **Speed Limiter Removal (`Vmax`):** `0x1E9E60..0x1E9E64` (`250.0 / 190.0 / 210.0 -> 260.0 km/h`, keeping `0x1E9E5E = 85.0 km/h` emergency limp) and `VSSCD_vMax_C` (`0x1EC266`: `220.0 -> 265.0 km/h`).
 - **Rail Overpressure Threshold:** `Rail_pOvrMeUnThresLow_C` (`0x1EA28C`: `1650.0 -> 1690.0 bar`, keeping `1720 / 1750 bar` upper protections untouched).
 - **DTC Table Audit (`DSM_Cla @ 0x1C7F49`, 205 paths):**
-  - **107 Active Critical DTCs:** Preserved all 22 factory-active paths and restored **85 critical motor/safety fault paths** (Turbo/Boost/VNT, Rail pressure & MeUn, Injectors 1–4 & misfire, Crank/Cam sync, Coolant/Oil/Fuel/IAT temps, 5V supply, Pedals, MAF electrical `P0100/0102/0103`, Glow plugs, VSS, ABS/CAN).
-  - **98 Masked DTCs (`0x00`):** EGR / Cooler / TVA / `P0101` airflow plausibility, DPF / Diff-P / EGT / doser, ADM Eolys module, unused 5-speed Manual AT/TCM paths, unused Cyl 5–6 paths, torque-monitoring anti-limp paths (`P061B/P061C/P1145`), and factory-empty slots.
+  - **105 Active Critical DTCs:** Preserved all 22 factory-active paths and restored **83 critical motor/safety fault paths** (Turbo/Boost/VNT, Rail pressure & MeUn, Injectors 1–4 & misfire, Crank/Cam sync, Coolant/Oil/Fuel/IAT temps, 5V supply, Pedals, MAF electrical `P0100/0102/0103`, Glow plugs, VSS, ABS/CAN).
+  - **100 Masked DTCs (`0x00`):** EGR / Cooler / TVA / `P0101` airflow plausibility, DPF / Diff-P / EGT / doser, ADM Eolys module, non-fitted Start-Stop hardware paths (`DFC 185` / `P0616` starter relay and `DFC 187` / `P2530` T15 feedback kept masked since this vehicle has no factory Start-Stop hardware), unused 5-speed Manual AT/TCM paths, unused Cyl 5–6 paths, torque-monitoring anti-limp paths (`P061B/P061C/P1145`), and factory-empty slots.
 
 ---
 
 ## Flashing Instructions
 
 1. Always perform and archive a full BDM backup (`backup`, `.FLS`, `.EPR`) before writing.
-2. Flash `Volvo_V50_1.6D_Mod3_Stage1Plus_Popcorn4500_Launch2500.FLS` via **K-TAG `P66` (`BOSCH EDC16+ FORD/PSA`)** BDM.
+2. Flash `Volvo_V50_1.6D_Mod2_Stage1Plus_Popcorn4500_Launch2500.FLS` via **K-TAG `P66` (`BOSCH EDC16+ FORD/PSA`)** BDM.
 3. If K-TAG prompts *"Select original file"* during checksum verification, point it to your original factory `.FLS` backup (all 12 Flash checksum blocks are already pre-calculated in this file).
 4. After first startup, scan for DTCs with VIDA/OBD to verify zero unexpected faults outside deleted emissions systems, and inspect live boost / rail pressure logs under full load.
 
@@ -100,7 +100,7 @@ Both limiters operate cycle-synchronously on every cylinder TDC (`Synchro`) dire
 
 ## Contact
 
-For the **3-Mode Switchable Multimap** (Eco / Stock / Stage 1+ with live dashboard indicator) or custom calibration inquiries, please get in touch:
+For the **3-Mode Switchable Multimap** (Stock / Stage 1+ Clean Popcorn / Stage 1+ Smoke Hard Cut with live dashboard indicator) or custom calibration inquiries, please get in touch:
 
 - **Email:** `kaanyildirim6000@gmail.com`
 - **Website:** https://kaanyildirim.com/
