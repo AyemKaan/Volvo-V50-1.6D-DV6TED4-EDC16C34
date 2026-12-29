@@ -164,3 +164,11 @@ This project is released as open source under the **GNU General Public License v
 ## Disclaimer
 
 This calibration is provided strictly for **off-road / closed-course / motorsport** use and ECU reverse-engineering research. Verify the mechanical health of your engine, `GT1544V` turbocharger, oil feed / sump strainer, injectors, intercooler piping, and clutch/flywheel before flashing tuned software. You assume full responsibility for compliance with local emissions and road regulations.
+
+---
+
+## License & Mandatory Attribution (GNU GPL-3.0 Section 7(b))
+
+- **Author:** [Kaan Yıldırım (Ayem Kaan Yildirim)](https://kaanyildirim.com/) · [GitHub](https://github.com/AyemKaan) · [Repository](https://github.com/AyemKaan/Volvo-V50-1.6D-DV6TED4-EDC16C34)
+- **License:** Copyright (C) 2026 [Kaan Yıldırım](https://kaanyildirim.com/) — Licensed under the **GNU General Public License v3.0 (GPL-3.0)** (`SPDX-License-Identifier: GPL-3.0-or-later`). See [LICENSE](LICENSE).
+- **Mandatory Attribution Notice (GNU GPL-3.0 Section 7(b)):** Any copy, fork, redistribution, or derivative work must visibly retain **`Kaan Yıldırım`**, **`https://kaanyildirim.com/`**, and **`https://github.com/AyemKaan/Volvo-V50-1.6D-DV6TED4-EDC16C34`** in source headers, documentation, exported reports, console banners, and interactive user interfaces (*Appropriate Legal Notices*). Removing attribution or closing the source terminates license rights. See [NOTICE](NOTICE).
