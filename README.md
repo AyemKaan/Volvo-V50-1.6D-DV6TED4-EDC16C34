@@ -6,11 +6,9 @@
 [![Popcorn](https://img.shields.io/badge/Synchro_Popcorn_%2F_HC-4500_RPM-f97316?style=for-the-badge)](#synchro-zero-fuel-popcorn--hardcut--launch-control)
 [![Launch](https://img.shields.io/badge/Launch_Control-2500_RPM-eab308?style=for-the-badge)](#synchro-zero-fuel-popcorn--hardcut--launch-control)
 [![Emissions](https://img.shields.io/badge/EGR_%2F_DPF_%2F_ADM-OFF-ef4444?style=for-the-badge)](#clean-base-emissions--dtc-restoration)
-[![Checksum](https://img.shields.io/badge/Checksum-12%2F12_0xCAFEAFFE_Verified-10b981?style=for-the-badge)](#included-binaries--checksums)
+[![Checksum](https://img.shields.io/badge/Checksum-12%2F12_0xCAFEAFFE_Verified-10b981?style=for-the-badge)](#included-binary--checksums)
 
 Complete **v3 3-Mode Switchable Multimap** calibration package for the **2010 Volvo V50 1.6D (DV6TED4)** equipped with **Bosch EDC16C34-2.30** — featuring atomic `r15` calibration switching via **Brake Pedal + Cruise `+`/`-`**, live **tachometer & glow-plug mode indication**, **Mod 3 unrestricted 1st/2nd gear torque (`340 Nm`)**, **4500 RPM Synchro Popcorn / Hardcut**, **2500 RPM Launch Control**, **EGR / DPF / ADM (Eolys) Delete**, **260 km/h Vmax**, and **105 restored critical safety DTCs**.
-
-The legacy standalone single-map **v2 Stage 1+ Popcorn** binary is also retained in this repository.
 
 ---
 
@@ -29,14 +27,13 @@ The legacy standalone single-map **v2 Stage 1+ Popcorn** binary is also retained
 
 ---
 
-## Included Binaries & Checksums
+## Included Binary & Checksums
 
 All **12 Bosch EDC16C34 `FADECAFE / CAFEAFFE`** Flash checksum blocks (`BOOT`, `CBOOT`, `CODE` `0x040000..0x0FFFFF`, runtime sub-blocks, and `CAL` `0x1C0000..0x1FDFFF`) are pre-computed and verified. Factory bootloader/CBOOT (`0x000000..0x03FFFF`) and RSA trailers remain 100% untouched.
 
 | File | Role | Size | `0x0FFF7C` (Code CS) | `0x1FDF78` (Cal CS) | SHA-256 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **`Volvo_V50_1.6D_MULTIMAP_v3_Mod3NoGearLim_HC4500.FLS`** | **Recommended — v3 3-Mode Switchable Multimap** (`Mod3NoGearLim`, `HC4500`, `Launch 2500`, EGR/DPF/ADM/SS Off, Vmax 260, 105 DTCs) | `2,097,152 B` | `0x56188A97` | `0xCF931143` | `92a20029a565092eef2438483ba965f266cd6b140b9cdb5d8687d1dfa5846167` |
-| **`Volvo_V50_1.6D_Mod2_Stage1Plus_Popcorn4500_Launch2500.FLS`** | Legacy — Standalone Single-Map Stage 1+ Popcorn (`v2`) | `2,097,152 B` | `0xB8A83A45` | `0x82D968ED` | `2ce96d6e2351f272835873b5dfab23efdea40a70fbc91988cf1353f4edf5471f` |
 
 ---
 
