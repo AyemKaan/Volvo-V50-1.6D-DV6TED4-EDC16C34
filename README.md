@@ -7,6 +7,7 @@
 [![Launch](https://img.shields.io/badge/Launch_Control-2500_RPM-eab308?style=for-the-badge)](#synchro-zero-fuel-popcorn--hardcut--launch-control)
 [![Emissions](https://img.shields.io/badge/EGR_%2F_DPF_%2F_ADM-OFF-ef4444?style=for-the-badge)](#clean-base-emissions--dtc-restoration)
 [![Checksum](https://img.shields.io/badge/Checksum-12%2F12_0xCAFEAFFE_Verified-10b981?style=for-the-badge)](#included-binary--checksums)
+[![License: GPL v3](https://img.shields.io/badge/License-GPL--3.0-blue?style=for-the-badge)](LICENSE)
 
 Complete **v3 3-Mode Switchable Multimap** calibration package for the **2010 Volvo V50 1.6D (DV6TED4)** equipped with **Bosch EDC16C34-2.30** — featuring atomic `r15` calibration switching via **Brake Pedal + Cruise `+`/`-`**, live **tachometer & glow-plug mode indication**, **Mod 3 unrestricted 1st/2nd gear torque (`340 Nm`)**, **4500 RPM Synchro Popcorn / Hardcut**, **2500 RPM Launch Control**, **EGR / DPF / ADM (Eolys) Delete**, **260 km/h Vmax**, and **105 restored critical safety DTCs**.
 
@@ -43,9 +44,9 @@ Mode switching runs directly inside the MPC562 PowerPC code sector using **atomi
 
 - **How to Switch Modes:** Hold the **Brake Pedal** and press **Cruise `+`** (`1 → 2 → 3`) or **Cruise `-`** (`3 → 2 → 1`).
 - **Cold Boot Default:** Always starts safely in **Mod 1** (`EcoPlus Comfort`, `r15 = 0x04A5A4`).
-- **Live Dashboard Feedback:**
-  - **Tachometer jump:** `1000 RPM` (Mod 1) · `2000 RPM` (Mod 2) · `3000 RPM` (Mod 3)
-  - **Glow-plug lamp blinks:** `1×` (Mod 1) · `2×` (Mod 2) · `3×` (Mod 3)
+- **Live Dashboard Feedback (`3 s` confirmation):**
+  - **Stationary:** Tachometer jumps to `1000 RPM` (Mod 1) · `2000 RPM` (Mod 2) · `3000 RPM` (Mod 3) **and** glow-plug lamp blinks `1×` / `2×` / `3×`.
+  - **While driving:** Tachometer continues showing live engine RPM; glow-plug lamp blinks `1×` (Mod 1) · `2×` (Mod 2) · `3×` (Mod 3).
 
 ### Mode Comparison
 
@@ -139,6 +140,12 @@ For custom calibrations, logging analysis, or related Volvo P1 tooling:
 - **Email:** `kaanyildirim6000@gmail.com`
 - **Website:** https://kaanyildirim.com/
 - **GitHub:** https://github.com/AyemKaan
+
+---
+
+## License
+
+This project is released as open source under the **GNU General Public License v3.0 (GPL-3.0)** — see the [LICENSE](LICENSE) file for details.
 
 ---
 
