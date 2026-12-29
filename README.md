@@ -8,6 +8,7 @@
 [![Emissions](https://img.shields.io/badge/EGR_%2F_DPF_%2F_ADM-OFF-ef4444?style=for-the-badge)](#clean-base-emissions--dtc-restoration)
 [![Checksum](https://img.shields.io/badge/Checksum-12%2F12_0xCAFEAFFE_Verified-10b981?style=for-the-badge)](#included-binary--checksums)
 [![License: GPL v3](https://img.shields.io/badge/License-GPL--3.0-blue?style=for-the-badge)](LICENSE)
+[![YouTube Demo](https://img.shields.io/badge/YouTube-Live_Demo_Short-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/shorts/cxCl6TjuGJo)
 
 Complete **v3 3-Mode Switchable Multimap** calibration package for the **2010 Volvo V50 1.6D (DV6TED4)** equipped with **Bosch EDC16C34-2.30** — featuring atomic `r15` calibration switching via **Brake Pedal + Cruise `+`/`-`**, live **tachometer & glow-plug mode indication**, **Mod 3 unrestricted 1st/2nd gear torque (`340 Nm`)**, **4500 RPM Synchro Popcorn / Hardcut**, **2500 RPM Launch Control**, **EGR / DPF / ADM (Eolys) Delete**, **260 km/h Vmax**, and **105 restored critical safety DTCs**.
 
@@ -15,11 +16,11 @@ Complete **v3 3-Mode Switchable Multimap** calibration package for the **2010 Vo
 
 ## Live Mode-Switching Demo Video
 
-[![Watch the v3 3-Mode Multimap live demo video](assets/multimap_demo_preview.jpg)](https://github.com/AyemKaan/Volvo-V50-1.6D-DV6TED4-EDC16C34/blob/main/assets/Volvo-V50-EDC16C34-Multimap-Short-HD.mp4)
+[![Watch the v3 3-Mode Multimap live demo on YouTube Shorts](assets/multimap_demo_preview.jpg)](https://youtube.com/shorts/cxCl6TjuGJo)
 
-> Click the preview banner above to watch the full **1080×1920 HD** demo on GitHub (`15.7 s`, audio included) — live **Brake + Cruise `+`/`-`** switching across **Mod 1 (`1000 RPM`)**, **Mod 2 (`2000 RPM`)**, and **Mod 3 (`3000 RPM`)** with glow-plug confirmation.
+> Click the preview banner above to watch the full **1080×1920 HD** demo on **YouTube Shorts** (`15.7 s`, audio included) — live **Brake + Cruise `+`/`-`** switching across **Mod 1 (`1000 RPM`)**, **Mod 2 (`2000 RPM`)**, and **Mod 3 (`3000 RPM`)** with glow-plug confirmation.
 >
-> **[▶ Watch in GitHub Player](https://github.com/AyemKaan/Volvo-V50-1.6D-DV6TED4-EDC16C34/blob/main/assets/Volvo-V50-EDC16C34-Multimap-Short-HD.mp4)** · **[⬇ Download Raw MP4 (15.2 MB)](https://github.com/AyemKaan/Volvo-V50-1.6D-DV6TED4-EDC16C34/raw/main/assets/Volvo-V50-EDC16C34-Multimap-Short-HD.mp4)**
+> **[▶ Watch on YouTube Shorts](https://youtube.com/shorts/cxCl6TjuGJo)** · **[▶ Watch in GitHub Player](https://github.com/AyemKaan/Volvo-V50-1.6D-DV6TED4-EDC16C34/blob/main/assets/Volvo-V50-EDC16C34-Multimap-Short-HD.mp4)** · **[⬇ Download Raw MP4 (15.2 MB)](https://github.com/AyemKaan/Volvo-V50-1.6D-DV6TED4-EDC16C34/raw/main/assets/Volvo-V50-EDC16C34-Multimap-Short-HD.mp4)**
 
 ---
 
@@ -150,6 +151,7 @@ For custom calibrations, logging analysis, or related Volvo P1 tooling:
 - **Email:** `kaanyildirim6000@gmail.com`
 - **Website:** https://kaanyildirim.com/
 - **GitHub:** https://github.com/AyemKaan
+- **YouTube:** https://www.youtube.com/@ayemkaanyildirim
 
 ---
 
